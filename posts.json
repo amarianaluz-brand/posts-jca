@@ -1,0 +1,186 @@
+{
+ "atualizado": "2026-12-28",
+ "perfil": {
+  "usuario": "jccontab",
+  "nome": "JC ASSESSORIA CONTÁBIL",
+  "categoria": "",
+  "posts": "30",
+  "seguidores": "346",
+  "seguindo": "642",
+  "bio": [
+   "▪️ Consultoria Contábil e Financeira",
+   "▪️ Gestão Fiscal e Trabalhista",
+   "▪️ Abertura e Regularização CNPJs",
+   "👇 Fale conosco"
+  ],
+  "link": "WhatsApp",
+  "destaques": [
+   {
+    "nome": "IRP 2026",
+    "img": "artes/perfil/destaque-1.jpg?v=202612281348"
+   },
+   {
+    "nome": "Serviços",
+    "img": "artes/perfil/destaque-2.jpg?v=202612281348"
+   },
+   {
+    "nome": "Clientes",
+    "img": "artes/perfil/destaque-3.jpg?v=202612281348"
+   },
+   {
+    "nome": "Contatos",
+    "img": "artes/perfil/destaque-4.jpg?v=202612281348"
+   },
+   {
+    "nome": "Localização",
+    "img": "artes/perfil/destaque-5.jpg?v=202612281348"
+   }
+  ],
+  "avatar": "artes/perfil/avatar.jpg?v=202612281348"
+ },
+ "destaques": [],
+ "posts": [
+  {
+   "id": "post-1",
+   "data": "2026-12-28",
+   "titulo": "Reforma Tributária: o que muda em 2027",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Em janeiro de 2027, a Reforma Tributária deixa de ser teste. O que muda para a sua empresa? 🔄\n\n2026 foi o ano de teste: as notas fiscais passaram a destacar 0,9% de CBS e 0,1% de IBS, sem cobrança efetiva.\n\nA partir de 2027, a CBS passa a ser cobrada, e o PIS e a COFINS deixam de existir.\n\nA transição vai até 2033. Nesse ano, IBS e CBS passam a valer de forma definitiva, e o ICMS e o ISS são extintos.\n\nCada regime (MEI, Simples Nacional e Lucro Presumido) tem regras próprias. Por isso, a análise precisa ser do seu caso, e não de uma regra geral.\n\nArraste para o lado e entenda o cronograma.\n\n👉 Quer saber como a Reforma afeta a sua empresa? Fale com a gente no link da bio.\n\nFontes: Senado Federal (cronograma da transição até 2033) · Agência Brasil (fase de testes em 2026)\n\nJúlio César Almeida · Contador · CRC 026281-DF",
+   "nota": "Programado para 28/12, às 19h. Se quiser mudar algo, peça antes desse horário.",
+   "historico": [],
+   "slides": [
+    "artes/post-1/01.jpg?v=202612281348",
+    "artes/post-1/02.jpg?v=202612281348",
+    "artes/post-1/03.jpg?v=202612281348",
+    "artes/post-1/04.jpg?v=202612281348",
+    "artes/post-1/05.jpg?v=202612281348"
+   ],
+   "capa": "artes/post-1/capa.jpg?v=202612281348"
+  },
+  {
+   "id": "post-2",
+   "data": "2026-12-30",
+   "titulo": "Reforma para MEI e ME",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Tem gente achando que a Reforma Tributária é só para empresa grande. Não é. ⚠️\n\nDesde janeiro, a nota fiscal já traz os campos do IBS e da CBS, e cada nota passa por um sistema digital.\n\nEm 2027, a CBS começa a substituir o PIS e a COFINS.\n\nQuem está no Simples continua no Simples, mas precisa entender como os créditos afetam quem compra de você.\n\nE um erro no CNAE ou no limite de faturamento pode levar ao desenquadramento pelo próprio sistema.\n\nPlanejar agora custa menos do que corrigir depois.\n\n👉 Vamos olhar o seu MEI ou a sua ME com calma? Fale com a gente no link da bio.\n\nFontes: Agência Brasil · Senado\n\nJúlio César Almeida · Contador · CRC 026281-DF",
+   "nota": "Programado para 30/12, às 19h. Júlio, confirme por favor: a frase \"Desde janeiro, a nota fiscal já traz os campos do IBS e da CBS\" vale também para MEI e Simples?",
+   "historico": [],
+   "slides": [
+    "artes/post-2/01.jpg?v=202612281348"
+   ],
+   "capa": "artes/post-2/capa.jpg?v=202612281348",
+   "video": "artes/post-2/video.mp4"
+  },
+  {
+   "id": "post-3",
+   "data": "2027-01-07",
+   "titulo": "Conta da empresa e conta pessoal",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Conta PJ é da empresa. Conta PF é sua. 💳\n\nMisturar as duas é um dos erros que mais dão dor de cabeça com a Receita.\n\nPagar a conta de casa com o cartão da empresa, ou receber uma venda na conta pessoal, pode ser entendido como confusão patrimonial.\n\nNa prática, isso dificulta comprovar as despesas, pode gerar multa e, em casos mais graves, o seu patrimônio pessoal pode responder pelas dívidas da empresa.\n\nTalvez você esteja lendo isso e pensando: \"nossa, eu faço isso\". Calma, tem solução:\n\n✅ Receba tudo pela conta da empresa.\n✅ Pague as despesas dela por ali.\n✅ Retire o seu dinheiro de forma organizada, como pró-labore ou distribuição de lucros.\n\n👉 Quer organizar isso direito? Fale com a gente no link da bio.\n\nFonte: Código Civil, art. 50 (Planalto)\n\nJúlio César Almeida · Contador · CRC 026281-DF",
+   "nota": "Programado para 07/01, às 19h.",
+   "historico": [],
+   "slides": [
+    "artes/post-3/01.jpg?v=202612281348"
+   ],
+   "capa": "artes/post-3/capa.jpg?v=202612281348",
+   "video": "artes/post-3/video.mp4"
+  }
+ ],
+ "standby": [],
+ "no_ar": [
+  {
+   "link": "https://www.instagram.com/p/DWB7CCok2zM/",
+   "tipo": "carrossel",
+   "fixado": true,
+   "capa": "artes/no-ar/01.jpg?v=202612281348"
+  },
+  {
+   "link": "https://www.instagram.com/reel/DWHEr0tiXSH/",
+   "tipo": "reels",
+   "fixado": true,
+   "capa": "artes/no-ar/02.jpg?v=202612281348"
+  },
+  {
+   "link": "https://www.instagram.com/p/DhTppImAm-S/",
+   "tipo": "arte",
+   "fixado": false,
+   "capa": "artes/no-ar/03.jpg?v=202612281348"
+  },
+  {
+   "link": "https://www.instagram.com/reel/DhS2MZSjDGe/",
+   "tipo": "reels",
+   "fixado": false,
+   "capa": "artes/no-ar/04.jpg?v=202612281348"
+  },
+  {
+   "link": "https://www.instagram.com/reel/DgyLVGZxjmY/",
+   "tipo": "reels",
+   "fixado": false,
+   "capa": "artes/no-ar/05.jpg?v=202612281348"
+  },
+  {
+   "link": "https://www.instagram.com/reel/DgvmiRdRjUw/",
+   "tipo": "reels",
+   "fixado": false,
+   "capa": "artes/no-ar/06.jpg?v=202612281348"
+  },
+  {
+   "link": "https://www.instagram.com/p/DgvmmiDo4x6/",
+   "tipo": "carrossel",
+   "fixado": false,
+   "capa": "artes/no-ar/07.jpg?v=202612281348"
+  },
+  {
+   "link": "https://www.instagram.com/p/DfpeO-kHElX/",
+   "tipo": "carrossel",
+   "fixado": false,
+   "capa": "artes/no-ar/08.jpg?v=202612281348"
+  },
+  {
+   "link": "https://www.instagram.com/reel/Dgs-23eJxmO/",
+   "tipo": "reels",
+   "fixado": false,
+   "capa": "artes/no-ar/09.jpg?v=202612281348"
+  },
+  {
+   "link": "https://www.instagram.com/p/DezTYiOnKtS/",
+   "tipo": "carrossel",
+   "fixado": false,
+   "capa": "artes/no-ar/10.jpg?v=202612281348"
+  },
+  {
+   "link": "https://www.instagram.com/p/DecBLfunLpm/",
+   "tipo": "carrossel",
+   "fixado": false,
+   "capa": "artes/no-ar/11.jpg?v=202612281348"
+  },
+  {
+   "link": "https://www.instagram.com/reel/DePJMUwhl2W/",
+   "tipo": "reels",
+   "fixado": false,
+   "capa": "artes/no-ar/12.jpg?v=202612281348"
+  },
+  {
+   "link": "https://www.instagram.com/p/DeJ_DD4HOyj/",
+   "tipo": "carrossel",
+   "fixado": false,
+   "capa": "artes/no-ar/13.jpg?v=202612281348"
+  },
+  {
+   "link": "https://www.instagram.com/reel/Dd9HAYwBg0x/",
+   "tipo": "reels",
+   "fixado": false,
+   "capa": "artes/no-ar/14.jpg?v=202612281348"
+  }
+ ],
+ "respostas": []
+}
